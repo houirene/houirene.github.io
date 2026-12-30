@@ -18,6 +18,18 @@ Before my PhD, I was a Research Lead in [Stephen MacNeil's](https://stevemacn.gi
   <h2>news & updates</h2>
   <div class="news-scroll">
     <ul>
+      <li>
+        <div class="news-date">Jan 2027</div>
+        <div class="news-text">
+           <i>Grading Builds Knowledge: Instructors’ and TAs’ Perspectives on How Generative AI Grading Risks Disconnecting Them from their Students</i> is accepted to <a href="https://chi2027.acm.org/" target="_blank" rel="noopener noreferrer">CHI '27</a>!
+        </div>
+      </li>
+      <li>
+        <div class="news-date">Jan 2027</div>
+        <div class="news-text">
+           <i>DreamPlace: An AI-Powered Elicitation Platform to Help Citizens Envision Community Spaces</i> is accepted to <a href="https://chi2027.acm.org/" target="_blank" rel="noopener noreferrer">CHI '27</a>!
+        </div>
+      </li>
        <li>
         <div class="news-date">Jun 2026</div>
         <div class="news-text">
@@ -33,19 +45,19 @@ Before my PhD, I was a Research Lead in [Stephen MacNeil's](https://stevemacn.gi
     <li>
         <div class="news-date">Jan 2026</div>
         <div class="news-text">
-           <i><a href="https://arxiv.org/pdf/2603.19504" target="_blank" rel = "noopener noreferrer">"Beyond the Desk: Barriers and Future Opportunities for AI to Assist Scientists in Embodied Physical Tasks"</a></i> is accepted to <a href="https://chi2026.acm.org/" target="_blank" rel="noopener noreferrer">CHI '26</a>!
+           <i><a href="https://arxiv.org/pdf/2603.19504" target="_blank" rel = "noopener noreferrer">Beyond the Desk: Barriers and Future Opportunities for AI to Assist Scientists in Embodied Physical Tasks</a></i> is accepted to <a href="https://chi2026.acm.org/" target="_blank" rel="noopener noreferrer">CHI '26</a>!
         </div>
       </li>
      <li>
         <div class="news-date">Jan 2026</div>
         <div class="news-text">
-           <i><a href="https://arxiv.org/pdf/2603.00057" target="_blank" rel="noopener noreferrer">"Bespoke Bots": Diverse Instructor Needs for Customizing Generative AI Classroom Chatbots"</a></i> is accepted to <a href="https://chi2026.acm.org/" target="_blank" rel="noopener noreferrer">CHI '26</a>!
+           <i><a href="https://arxiv.org/pdf/2603.00057" target="_blank" rel="noopener noreferrer">"Bespoke Bots": Diverse Instructor Needs for Customizing Generative AI Classroom Chatbots</a></i> is accepted to <a href="https://chi2026.acm.org/" target="_blank" rel="noopener noreferrer">CHI '26</a>!
         </div>
       </li>
     <li>
         <div class="news-date">May 2025</div>
         <div class="news-text">
-           <i>"Value-Centered Framing Supports Inclusive Idea Convergence in Participatory Civic Design"</i> is accepted to <a href="https://ci.acm.org/2025/" target="_blank" rel="noopener noreferrer">CI '25</a>.
+           <i>Value-Centered Framing Supports Inclusive Idea Convergence in Participatory Civic Design</i> is accepted to <a href="https://ci.acm.org/2025/" target="_blank" rel="noopener noreferrer">CI '25</a>.
         </div>
       </li>
       <li>
@@ -57,7 +69,7 @@ Before my PhD, I was a Research Lead in [Stephen MacNeil's](https://stevemacn.gi
       <li>
         <div class="news-date">Mar 2025</div>
         <div class="news-text">
-          <i><a href="https://www.researchgate.net/publication/390773068_All_Roads_Lead_to_ChatGPT_How_Generative_AI_is_Eroding_Social_Interactions_and_Student_Learning_Communities" target="_blank" rel="noopener noreferrer">"All Roads Lead to ChatGPT": The Social Impact of Generative AI and Erosion of Student Learning Communities</a></i> is accepted to ITiCSE 2025.
+          <i><a href="https://www.researchgate.net/publication/390773068_All_Roads_Lead_to_ChatGPT_How_Generative_AI_is_Eroding_Social_Interactions_and_Student_Learning_Communities" target="_blank" rel="noopener noreferrer">"All Roads Lead to ChatGPT": How Generative AI is Eroding Social Interactions and Student Learning Communities</a></i> is accepted to ITiCSE 2025.
         </div>
       </li>
       <li>
